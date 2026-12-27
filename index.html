@@ -12,7 +12,7 @@ table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:6p
 </head>
 <body>
 <h1>Sorcerer Sling – Privacy Policy</h1>
-<p><strong>Effective date:</strong> 23 October 2026 (previous version: 15 October 2026)</p>
+<p><strong>Effective date:</strong> 28 December 2026 (previous version: 23 October 2026)</p>
 <p>This policy explains what information is handled when you play <strong>Sorcerer Sling</strong> (Android package <code>dev.dzoft.sorcerorsling</code>), a game published by <strong>Laser Lance</strong>, a trading name of Dzoft Limited, New Zealand ("we", "us"). It adds game-specific detail to the <a href="https://laserlance.games/legal.html#privacy">Laser Lance Privacy Policy</a>; use of the game is covered by the <a href="https://laserlance.games/legal.html#terms">Laser Lance Terms of Service</a>.</p>
 
 <h2>Summary</h2>
@@ -23,6 +23,7 @@ table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:6p
 <li>We collect <strong>gameplay analytics for game quality</strong>: for example which levels are started, retried, won, lost or abandoned, how long two-player games last, which shop items are looked at and bought, frame rate, and error reports. We use them only to find problems and to balance and improve the game. You can switch this off in Options.</li>
 <li>You can erase everything we hold about you at any time with <strong>Options &rarr; Delete My Data</strong>.</li>
 <li>The game shows advertisements through Google AdMob. Google collects some device and usage data to deliver and measure those ads, as described below.</li>
+<li>Android versions after 2.6 use <strong>Google Analytics for Firebase</strong> to measure whether our own adverts bring players who enjoy the game. It is switched off together with our analytics by <strong>Share Gameplay Data</strong> in Options.</li>
 </ul>
 
 <h2 id="delete-your-data">How to delete your data</h2>
@@ -33,7 +34,7 @@ table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:6p
 </ol>
 <p>Or email <a href="mailto:sorcerorsling@laserlance.games?subject=Sorcerer%20Sling%20data%20deletion">sorcerorsling@laserlance.games</a> with the subject "Sorcerer Sling data deletion" and roughly when you installed the game; we will delete your records within 30 days.</p>
 <p><strong>What is deleted:</strong> your player record (balances, equipped items, platform and app version), purchase history, unlocked items and achievements, level progress, and all gameplay analytics linked to your player ID. Nothing is kept afterwards except routine encrypted database backups, which expire within 7 days.</p>
-<p><strong>What is not deleted:</strong> the save on your own device (uninstall the game or clear its storage to remove it), payment records held by Google Play, and advertising data held by Google (manage it in your Google account and device settings).</p>
+<p><strong>What is not deleted:</strong> the save on your own device (uninstall the game or clear its storage to remove it), payment records held by Google Play, and advertising and Google Analytics data already held by Google (manage it in your Google account and device settings).</p>
 
 <h2>Information we collect and store</h2>
 <p>All of it is linked only to the anonymous player ID, never to your name, email or advertising ID. It is sent encrypted (HTTPS) and stored in a Microsoft Azure SQL database in Australia (Australia East region), operated for us by Microsoft as our hosting provider.</p>
@@ -46,7 +47,7 @@ table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:6p
 <tr><td>Diagnostics</td><td>Average frame rate while playing a level, and the message and code location of unexpected errors in the game (at most five per launch, no personal data)</td><td>Game quality: finding and fixing crashes, bugs and slow levels</td></tr>
 <tr><td>App and device details</td><td>Platform (Android/iOS) and app version, sent with the above</td><td>Support and compatibility</td></tr>
 </table>
-<p>We do not sell this data, do not share it with advertisers and do not use it for advertising. Analytics are read only as totals across all players (for example "level 12 was retried 1,000 times" or "players who stopped playing were last on level 40"); we do not build profiles of individual players. Your full save is also kept on your device and removed when you uninstall the game.</p>
+<p>We do not sell the data in this table, do not share it with advertisers and do not use it for advertising (what Google Analytics receives is described separately below). Analytics are read only as totals across all players (for example "level 12 was retried 1,000 times" or "players who stopped playing were last on level 40"); we do not build profiles of individual players. Your full save is also kept on your device and removed when you uninstall the game.</p>
 
 <h2>Advertising (Google AdMob)</h2>
 <p>The game uses the Google Mobile Ads SDK (AdMob) to show rewarded ads that you choose to watch and occasional full-screen ads. When an ad is requested or shown, Google may automatically collect and process:</p>
@@ -60,10 +61,21 @@ table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:6p
 </table>
 <p>This data is collected by Google, not stored by us, and is transferred encrypted. Google's use of it is described in <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
 
+<h2 id="google-analytics">Measuring our own adverts (Google Analytics for Firebase)</h2>
+<p>Android versions after 2.6 include Google Analytics for Firebase, a service of Google. We link it to our Google Ads account to see which of our adverts bring people who really play. The iOS version does not include it.</p>
+<table>
+<tr><th>Data Google collects</th><th>Why</th></tr>
+<tr><td>Two events from us, each sent at most once per installation: that you won the first tutorial, and that you started level 3</td><td>Measuring and improving our Google Ads campaigns</td></tr>
+<tr><td>Events Google records by itself, such as first opening the game, sessions, screens and their length, app updates, adverts shown and in-app purchases</td><td>Measuring our Google Ads campaigns, analytics</td></tr>
+<tr><td>App instance ID and advertising ID</td><td>Telling installations apart and matching an installation with an advert</td></tr>
+<tr><td>Device model, operating system, language, app version, and approximate location (country or city) estimated from the IP address</td><td>Analytics</td></tr>
+</table>
+<p>We do not send Google your player ID, email address or anything you type. We have not switched on personalised advertising for the link between Google Analytics and Google Ads. Nothing is collected until the ad consent check has finished for the first time; players in the EEA and UK are only measured if they agree. Google keeps the data for no longer than 14 months. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+
 <h2>Your choices</h2>
 <ul>
-<li><strong>Share Gameplay Data</strong> (in Options): untick it and the game stops collecting and sending analytics events, and clears any it had not sent yet.</li>
-<li><strong>Delete My Data</strong> (in Options, tap twice): immediately deletes your player record, purchase history, unlocks, progress and all analytics we hold for your player ID, then gives the game a new ID. The save on your device is kept.</li>
+<li><strong>Share Gameplay Data</strong> (in Options): untick it and the game stops collecting and sending analytics events, and clears any it had not sent yet. It also switches off Google Analytics for Firebase.</li>
+<li><strong>Delete My Data</strong> (in Options, tap twice): immediately deletes your player record, purchase history, unlocks, progress and all analytics we hold for your player ID, then gives the game a new ID. It also resets the Google Analytics ID and clears its data on your device. The save on your device is kept.</li>
 <li>You can also email us to delete your data or to receive a copy of it.</li>
 <li>You can reset or delete your advertising ID, or opt out of ad personalisation, in your device's settings (Settings &gt; Google &gt; Ads, or Settings &gt; Privacy &gt; Ads). Players in the EEA and UK can change their ad consent choice in Options &rarr; Privacy Options.</li>
 <li>The game can be played offline. No ads are loaded and nothing is sent to us while your device is offline; queued data is sent when you are next online.</li>
@@ -80,7 +92,7 @@ table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:6p
 <li>Gameplay analytics and diagnostics are deleted automatically after 13 months.</li>
 <li>Your player record, progress, unlocks and purchase history are deleted automatically 24 months after you last played, or straight away when you use Delete My Data or ask us by email.</li>
 <li>Data saved on your device is removed when you uninstall the game or clear its storage.</li>
-<li>For data held by Google in connection with advertising, use the controls in your Google account and device settings.</li>
+<li>For data held by Google in connection with advertising and Google Analytics, use the controls in your Google account and device settings.</li>
 </ul>
 
 <h2>Your rights</h2>
